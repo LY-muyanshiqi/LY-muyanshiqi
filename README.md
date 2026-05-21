@@ -36,6 +36,7 @@
 - 大数据 + 有限元仿真 + 深度学习三引擎驱动
 
 ### 🏥 坝道微医 — 安全诊断技术领航者（旗舰项目）
+[![GitHub](https://img.shields.io/badge/Repo-badao__weiyi-black?style=flat-square&logo=github)](https://github.com/LY-muyanshiqi/badao-weiyi)
 - 水利部认定全国 15 家高水平团队，**唯一本科生团队**
 - 310 座小型水利工程数据库 | 18 个 AI 算法库 | 诊断精度 **92%**（国内最高）
 - 时空聚类技术：监测点降低 60%，耗时降至传统 **1/3**
@@ -43,6 +44,7 @@
 
 ### ⚡ 火电深度调峰 + 抽水蓄能减碳效益优化
 [![GitHub](https://img.shields.io/badge/Repo-thermal_peak_shaving-black?style=flat-square&logo=github)](https://github.com/LY-muyanshiqi/thermal-peak-shaving-pumped-storage)
+[![GitHub](https://img.shields.io/badge/Repo-pumped_storage_carbon-black?style=flat-square&logo=github)](https://github.com/LY-muyanshiqi/pumped-storage-carbon)
 - **NSLDE 多目标优化算法**（差分进化 + Lévy 飞行）
 - 365 天 × 24 小时 = 8760 点时序精细调度 | 100 个 Pareto 非劣解
 - Streamlit 8 页交互平台：桑基图、Pareto 前沿、3D 可视化
@@ -53,11 +55,13 @@
 - 5 大开源模块：水文预测 / 洪水模拟 / 水资源管理 / 大坝安全 / 水质监测
 
 ### 🌽 遥感玉米产量预测 — 统计建模大赛
+[![GitHub](https://img.shields.io/badge/Repo-statistical__modeling__corn-black?style=flat-square&logo=github)](https://github.com/LY-muyanshiqi/statistical-modeling-corn)
 - **Detrending + LSTM-Attention + 1D-CNN + XGBoost** 四层融合
 - R² = **0.8236** | MAPE = **5.11%** | 6 模型对比 + 消融实验 + SHAP 分析
 - GEE 云平台 + MODIS + ERA5-Land | 2002-2024 年 23 年长时序
 
 ### 🚛 华中杯 — 城市绿色物流配送调度
+[![GitHub](https://img.shields.io/badge/Repo-huazhong__cup__vrp-black?style=flat-square&logo=github)](https://github.com/LY-muyanshiqi/huazhong-cup-vrp)
 - **Hybrid-ILS 算法**：GA + 多算子局部搜索 + 模拟退火
 - 98 客户 · 5 车型 · 134 车调度 | 127 约束 · 6 维成本 | 8000+ 行代码 · 278 页论文
 
